@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Angular
+angular/dist/
+angular/.angular/cache/
+angular/src/environments/environment.ts
+angular/src/environments/environment.prod.ts
+
+# Express
+express/node_modules/
+express/.env
+express/.env.*
+
+# Build & coverage
+dist/
+coverage/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
